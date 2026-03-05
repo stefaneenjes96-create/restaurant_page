@@ -1,6 +1,10 @@
-const contentDiv = document.querySelector("#content");
+export default function Home () {
+    const contentDiv = document.querySelector("#content");
 
-const restaurantName = document.createElement("h1");
-restaurantName.textContent = "Special Angus";
+    contentDiv.innerHTML = "";
 
-contentDiv.append(restaurantName);
+    const restaurantName = document.createElement("h1");
+    restaurantName.textContent = "Home";
+
+    contentDiv.append(restaurantName);
+}
