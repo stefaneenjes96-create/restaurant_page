@@ -3,6 +3,10 @@
     margin: 0;
 }
 
+body {
+    font-size: 20px;
+}
+
 header {
     display: flex;
     justify-content: center;
@@ -18,4 +22,19 @@ header {
     background-color: beige;
 
     height: 100vh;
+
+    display: grid;
+    grid-template-rows: 1fr 5fr;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.header {
+    align-self: center;
+}
+
+.about-us {
+    width: 60vw;
+    line-height: 1.8rem;
 }

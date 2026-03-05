@@ -3,11 +3,9 @@ import Home from "./home.js";
 import Menu from "./menu.js";
 import Contact from "./contact.js";
 
-console.log("test");
+Home();
 
 const buttons = Array.from(document.querySelectorAll("button"));
-
-console.log(buttons);
 
 buttons[0].addEventListener("click", () => {
     Home();
