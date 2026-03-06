@@ -5,6 +5,9 @@
 
 body {
     font-size: 20px;
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 1fr 6fr 1fr;
 }
 
 header {
@@ -21,7 +24,7 @@ header {
 #content {
     background-color: beige;
 
-    height: 100vh;
+    height: 100%;
 
     display: grid;
     grid-template-rows: 1fr 5fr;
@@ -37,4 +40,13 @@ header {
 .about-us {
     width: 60vw;
     line-height: 1.8rem;
+}
+
+.items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 4rem;
+    
+    padding: 4rem;
 }
