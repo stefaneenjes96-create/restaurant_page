@@ -5,7 +5,10 @@ export default function Menu() {
 
     const menuHeader = document.createElement("h1");
     menuHeader.textContent = "Menu";
-    menuHeader.classList.add("header")
+    menuHeader.classList.add("header");
+
+    const menuDiv = document.createElement("div");
+    menuDiv.classList.add("menu-div");
 
     const menuItem = (itemName, itemDecription) => {
         const div = document.createElement("div");
@@ -22,7 +25,7 @@ export default function Menu() {
 
     const itemNames = ["Angus Beef", "Chicken Wings", "Hamburger", "Chicken Sandwich", "Shoarma", "Broodje Frikandel"];
     const itemDiscriptions = ["Premium Angus beef, expertly grilled to enhance its natural marbling, delivering exceptional tenderness and rich, full-bodied flavor.",
-                            "Crispy, golden chicken wings, perfectly seasoned and tossed in your ch,oice of signature sauces for a bold and satisfying taste.",
+                            "Crispy, golden chicken wings, perfectly seasoned and tossed in your choice of signature sauces for a bold and satisfying taste.",
                             "A succulent grilled beef patty served in a freshly toasted bun, topped with crisp lettuce, ripe tomato, and our house-made signature sauce.",
                             "Tender chicken fillet, grilled or delicately crispy, layered on a toasted bun with fresh garden toppings and a creamy house sauce.",
                             "Finely sliced, aromatic spiced meat slow-roasted on a vertical rotisserie, served in warm bread with fresh vegetables and our signature garlic sauce.",
@@ -35,5 +38,6 @@ export default function Menu() {
         itemDiv.append(menuItem(itemNames[i], itemDiscriptions[i]))
     }
 
-    contentDiv.append(menuHeader, itemDiv);
+    menuDiv.append(menuHeader, itemDiv);
+    contentDiv.append(menuDiv);
 }

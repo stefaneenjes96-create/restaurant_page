@@ -3,6 +3,9 @@ export default function Home () {
 
     contentDiv.innerHTML = "";
 
+    const textDiv = document.createElement("div");
+    textDiv.classList.add("home-div");
+
     const homeHeader = document.createElement("h1");
     homeHeader.textContent = "Home";
     homeHeader.classList.add("header");
@@ -17,5 +20,7 @@ export default function Home () {
                             At Special Angus, it’s not just a meal — it’s a taste of quality you can trust.`;
     aboutUs.classList.add("about-us");
 
-    contentDiv.append(homeHeader, aboutUs);
+    textDiv.append(homeHeader, aboutUs);
+
+    contentDiv.append(textDiv);
 }
