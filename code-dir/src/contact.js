@@ -3,6 +3,9 @@ export default function Contact() {
 
     contentDiv.innerHTML = "";
 
+    const contactDiv = document.createElement("div");
+    contactDiv.classList.add("contact-div");
+
     const contactHeader = document.createElement("h1");
     contactHeader.textContent = "Contact";
     contactHeader.classList.add("header");
@@ -23,5 +26,6 @@ export default function Contact() {
         contactInfoDiv.append(infoElement);
     })
 
-    contentDiv.append(contactHeader, contactInfoDiv);
+    contactDiv.append(contactHeader, contactInfoDiv);
+    contentDiv.append(contactDiv);
 }
