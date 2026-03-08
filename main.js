@@ -16,7 +16,7 @@
   \*************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/noSourceMaps.js */ \"./node_modules/css-loader/dist/runtime/noSourceMaps.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/api.js */ \"./node_modules/css-loader/dist/runtime/api.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);\n// Imports\n\n\nvar ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));\n// Module\n___CSS_LOADER_EXPORT___.push([module.id, `body {\n    background-color: blue;\n}`, \"\"]);\n// Exports\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);\n\n\n//# sourceURL=webpack://webpack-practice/./src/style.css?./node_modules/css-loader/dist/cjs.js\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/noSourceMaps.js */ \"./node_modules/css-loader/dist/runtime/noSourceMaps.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/api.js */ \"./node_modules/css-loader/dist/runtime/api.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);\n/* harmony import */ var _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/getUrl.js */ \"./node_modules/css-loader/dist/runtime/getUrl.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2__);\n// Imports\n\n\n\nvar ___CSS_LOADER_URL_IMPORT_0___ = new URL(/* asset import */ __webpack_require__(/*! images/background.png */ \"./src/images/background.png\"), __webpack_require__.b);\nvar ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));\nvar ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(___CSS_LOADER_URL_IMPORT_0___);\n// Module\n___CSS_LOADER_EXPORT___.push([module.id, `* {\n    padding: 0;\n    margin: 0;\n}\n\nbody {\n    font-size: 20px;\n    height: 100vh;\n    display: grid;\n    grid-template-rows: 2fr 14fr 1fr;\n    background-image: url(${___CSS_LOADER_URL_REPLACEMENT_0___});\n    background-size: contain;\n    background-attachment: fixed;\n\n    color: white;\n}\n\nheader {\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    flex-direction: column;\n\n    background-color: rgba(0, 0, 0, 0.7);\n\n    border-bottom: 2px solid rgba(300, 300, 300, 0.5);\n}\n\nheader h1 {\n    font-size: 3rem;\n    padding-top: 1rem;\n}\n\nheader button {\n    padding: 0.3rem 0.8rem;\n    background-color: rgba(300, 300, 300, 0.5);\n    margin: 0 0.5rem;\n    border-radius: 0.5rem 0.5rem 0 0;\n}\n\nheader button:hover {\n    background-color: rgba(300, 300, 300, 0.8);\n    cursor: pointer;\n}\n\nheader .active {\n    background-color: rgba(300, 300, 300, 0.8);\n}\n\n#content {\n    display: grid;\n    justify-content: center;\n    align-items: center;\n\n    text-align: center;\n\n    font-weight: 500;\n    font-size: 1.5rem;\n\n    margin: 3rem;\n\n    height: fit-content;\n    width: auto;\n\n    padding: 2rem;\n}\n\n.home-div {\n    background-color: rgba(0, 0, 0, 0.5);\n    padding: 2rem;\n    \n    border-radius: 2rem;\n    border: 2px solid rgba(300, 300, 300, 0.5);\n\n    display: flex;\n    flex-direction: column;\n\n    justify-content: flex-start;\n    align-items: center;\n    gap: 2rem;\n\n    height: fit-content;\n}\n\n.menu-div {\n    background-color: rgba(0, 0, 0, 0.5);\n    padding: 2rem;\n\n    border-radius: 2rem;\n    border: 2px solid rgba(300, 300, 300, 0.5);\n\n    display: flex;\n    flex-direction: column;\n\n    gap: 1rem;\n\n    height: fit-content;\n}\n\n.contact-div {\n    display: flex;\n    flex-direction: column;\n\n    background-color: rgba(0, 0, 0, 0.5);\n    gap: 2rem;\n\n    padding: 2rem;\n\n    border-radius: 2rem;\n    border: 2px solid rgba(300, 300, 300, 0.5);\n}\n\n.contact-div div {\n    display: flex;\n    flex-direction: column;\n    gap: 1rem;\n}\n \n.header {\n    align-self: center;\n}\n\n.about-us {\n    width: 60vw;\n    line-height: 1.8rem;\n}\n\n.items {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    grid-template-rows: 1fr 1fr 1fr;\n    gap: 4rem;\n\n    padding: 0 4rem;\n\n    font-size: 0.8em;\n}\n\n.items div {\n    border: 2px solid rgba(300, 300, 300, 0.5);\n    border-radius: 2rem;\n\n    box-shadow: 3px 3px 3px 3px rgba(300, 300, 300, 0.2);\n\n    padding: 1rem;\n}\n\n.items h3 {\n    margin-bottom: 1rem;\n}\n\nfooter {\n    background-color: rgba(0, 0, 0, 0.5);\n    margin-top: auto;\n    padding: 1rem;\n    \n    display: flex;\n    justify-content: center;\n    align-items: center;\n}`, \"\"]);\n// Exports\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);\n\n\n//# sourceURL=webpack://webpack-practice/./src/style.css?./node_modules/css-loader/dist/cjs.js\n}");
 
 /***/ },
 
@@ -27,6 +27,16 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpa
 (module) {
 
 eval("{\n\n/*\n  MIT License http://www.opensource.org/licenses/mit-license.php\n  Author Tobias Koppers @sokra\n*/\nmodule.exports = function (cssWithMappingToString) {\n  var list = [];\n\n  // return the list of modules as css string\n  list.toString = function toString() {\n    return this.map(function (item) {\n      var content = \"\";\n      var needLayer = typeof item[5] !== \"undefined\";\n      if (item[4]) {\n        content += \"@supports (\".concat(item[4], \") {\");\n      }\n      if (item[2]) {\n        content += \"@media \".concat(item[2], \" {\");\n      }\n      if (needLayer) {\n        content += \"@layer\".concat(item[5].length > 0 ? \" \".concat(item[5]) : \"\", \" {\");\n      }\n      content += cssWithMappingToString(item);\n      if (needLayer) {\n        content += \"}\";\n      }\n      if (item[2]) {\n        content += \"}\";\n      }\n      if (item[4]) {\n        content += \"}\";\n      }\n      return content;\n    }).join(\"\");\n  };\n\n  // import a list of modules into the list\n  list.i = function i(modules, media, dedupe, supports, layer) {\n    if (typeof modules === \"string\") {\n      modules = [[null, modules, undefined]];\n    }\n    var alreadyImportedModules = {};\n    if (dedupe) {\n      for (var k = 0; k < this.length; k++) {\n        var id = this[k][0];\n        if (id != null) {\n          alreadyImportedModules[id] = true;\n        }\n      }\n    }\n    for (var _k = 0; _k < modules.length; _k++) {\n      var item = [].concat(modules[_k]);\n      if (dedupe && alreadyImportedModules[item[0]]) {\n        continue;\n      }\n      if (typeof layer !== \"undefined\") {\n        if (typeof item[5] === \"undefined\") {\n          item[5] = layer;\n        } else {\n          item[1] = \"@layer\".concat(item[5].length > 0 ? \" \".concat(item[5]) : \"\", \" {\").concat(item[1], \"}\");\n          item[5] = layer;\n        }\n      }\n      if (media) {\n        if (!item[2]) {\n          item[2] = media;\n        } else {\n          item[1] = \"@media \".concat(item[2], \" {\").concat(item[1], \"}\");\n          item[2] = media;\n        }\n      }\n      if (supports) {\n        if (!item[4]) {\n          item[4] = \"\".concat(supports);\n        } else {\n          item[1] = \"@supports (\".concat(item[4], \") {\").concat(item[1], \"}\");\n          item[4] = supports;\n        }\n      }\n      list.push(item);\n    }\n  };\n  return list;\n};\n\n//# sourceURL=webpack://webpack-practice/./node_modules/css-loader/dist/runtime/api.js?\n}");
+
+/***/ },
+
+/***/ "./node_modules/css-loader/dist/runtime/getUrl.js"
+/*!********************************************************!*\
+  !*** ./node_modules/css-loader/dist/runtime/getUrl.js ***!
+  \********************************************************/
+(module) {
+
+eval("{\n\nmodule.exports = function (url, options) {\n  if (!options) {\n    options = {};\n  }\n  if (!url) {\n    return url;\n  }\n  url = String(url.__esModule ? url.default : url);\n\n  // If url is already wrapped in quotes, remove them\n  if (/^['\"].*['\"]$/.test(url)) {\n    url = url.slice(1, -1);\n  }\n  if (options.hash) {\n    url += options.hash;\n  }\n\n  // Should url be wrapped?\n  // See https://drafts.csswg.org/css-values-3/#urls\n  if (/[\"'() \\t\\n]|(%20)/.test(url) || options.needQuotes) {\n    return \"\\\"\".concat(url.replace(/\"/g, '\\\\\"').replace(/\\n/g, \"\\\\n\"), \"\\\"\");\n  }\n  return url;\n};\n\n//# sourceURL=webpack://webpack-practice/./node_modules/css-loader/dist/runtime/getUrl.js?\n}");
 
 /***/ },
 
@@ -110,13 +120,53 @@ eval("{\n\n/* istanbul ignore next  */\nfunction styleTagTransform(css, styleEle
 
 /***/ },
 
+/***/ "./src/images/background.png"
+/*!***********************************!*\
+  !*** ./src/images/background.png ***!
+  \***********************************/
+(module, __unused_webpack_exports, __webpack_require__) {
+
+eval("{module.exports = __webpack_require__.p + \"53c7c7f2f2176c88f09d.png\";\n\n//# sourceURL=webpack://webpack-practice/./src/images/background.png?\n}");
+
+/***/ },
+
+/***/ "./src/contact.js"
+/*!************************!*\
+  !*** ./src/contact.js ***!
+  \************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (/* binding */ Contact)\n/* harmony export */ });\nfunction Contact() {\n    const contentDiv = document.querySelector(\"#content\");\n\n    contentDiv.innerHTML = \"\";\n\n    const contactDiv = document.createElement(\"div\");\n    contactDiv.classList.add(\"contact-div\");\n\n    const contactHeader = document.createElement(\"h1\");\n    contactHeader.textContent = \"Contact\";\n    contactHeader.classList.add(\"header\");\n\n    const contactInfo = {\n        phoneNumber: {itemName: \"Phone Number: \", itemValue: \"+1-123-456-7890\"},\n        address: {itemName: \"Address: \", itemValue: \"123 Real Place Ave\"},\n        city: {itemName: \"City: \", itemValue: \"New York City\"},\n        zipcode: {itemName: \"Zipcode: \", itemValue: \"12345\"},\n    }\n\n    const contactInfoDiv = document.createElement(\"div\");\n\n    Object.keys(contactInfo).forEach((item) => {\n        const infoElement = document.createElement(\"p\");\n        infoElement.textContent = `${contactInfo[item].itemName} ${contactInfo[item].itemValue}`;\n\n        contactInfoDiv.append(infoElement);\n    })\n\n    contactDiv.append(contactHeader, contactInfoDiv);\n    contentDiv.append(contactDiv);\n}\n\n//# sourceURL=webpack://webpack-practice/./src/contact.js?\n}");
+
+/***/ },
+
+/***/ "./src/home.js"
+/*!*********************!*\
+  !*** ./src/home.js ***!
+  \*********************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (/* binding */ Home)\n/* harmony export */ });\nfunction Home () {\n    const contentDiv = document.querySelector(\"#content\");\n\n    contentDiv.innerHTML = \"\";\n\n    const textDiv = document.createElement(\"div\");\n    textDiv.classList.add(\"home-div\");\n\n    const homeHeader = document.createElement(\"h1\");\n    homeHeader.textContent = \"Home\";\n    homeHeader.classList.add(\"header\");\n\n    const aboutUs = document.createElement(\"p\");\n    aboutUs.textContent = `Welcome to Special Angus, where great food and great company come together. At Special Angus, we are passionate about serving\n                            high-quality Angus beef, cooked to perfection and full of flavor. \n                            From juicy steaks to handcrafted burgers, every dish is prepared with care using fresh ingredients and time-honored recipes.\n                            Our goal is simple — to create a warm, inviting place where friends and families can gather to enjoy delicious meals and \n                            memorable moments. Whether you're joining us for a casual lunch, a special celebration, or a perfectly grilled steak dinner, \n                            we’re committed to giving you an exceptional dining experience every time.\n                            At Special Angus, it’s not just a meal — it’s a taste of quality you can trust.`;\n    aboutUs.classList.add(\"about-us\");\n\n    textDiv.append(homeHeader, aboutUs);\n\n    contentDiv.append(textDiv);\n}\n\n//# sourceURL=webpack://webpack-practice/./src/home.js?\n}");
+
+/***/ },
+
 /***/ "./src/index.js"
 /*!**********************!*\
   !*** ./src/index.js ***!
   \**********************/
 (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _style_css__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./style.css */ \"./src/style.css\");\n\n\nconsole.log(\"test\");\n\n//# sourceURL=webpack://webpack-practice/./src/index.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _style_css__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./style.css */ \"./src/style.css\");\n/* harmony import */ var _home_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./home.js */ \"./src/home.js\");\n/* harmony import */ var _menu_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./menu.js */ \"./src/menu.js\");\n/* harmony import */ var _contact_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./contact.js */ \"./src/contact.js\");\n\n\n\n\n\n(0,_home_js__WEBPACK_IMPORTED_MODULE_1__[\"default\"])();\n\nconst buttons = Array.from(document.querySelectorAll(\"button\"));\n\nbuttons[0].addEventListener(\"click\", () => {\n    (0,_home_js__WEBPACK_IMPORTED_MODULE_1__[\"default\"])();\n    setAvtiveButton(buttons[0]);\n});\n\nbuttons[1].addEventListener(\"click\", () => {\n    (0,_menu_js__WEBPACK_IMPORTED_MODULE_2__[\"default\"])();\n    setAvtiveButton(buttons[1]);\n});\n\nbuttons[2].addEventListener(\"click\", () => {\n    (0,_contact_js__WEBPACK_IMPORTED_MODULE_3__[\"default\"])();\n    setAvtiveButton(buttons[2]);\n});\n\nfunction setAvtiveButton(button) {\n    buttons.forEach((button) => {\n        if (button.classList.contains(\"active\")) {\n            button.classList.remove(\"active\");\n        }\n    });\n    button.classList.add(\"active\");\n}\n\n//# sourceURL=webpack://webpack-practice/./src/index.js?\n}");
+
+/***/ },
+
+/***/ "./src/menu.js"
+/*!*********************!*\
+  !*** ./src/menu.js ***!
+  \*********************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (/* binding */ Menu)\n/* harmony export */ });\nfunction Menu() {\n    const contentDiv = document.querySelector(\"#content\");\n\n    contentDiv.innerHTML = \"\";\n\n    const menuHeader = document.createElement(\"h1\");\n    menuHeader.textContent = \"Menu\";\n    menuHeader.classList.add(\"header\");\n\n    const menuDiv = document.createElement(\"div\");\n    menuDiv.classList.add(\"menu-div\");\n\n    const menuItem = (itemName, itemDecription) => {\n        const div = document.createElement(\"div\");\n        const itemNameElement = document.createElement(\"h3\");\n        itemNameElement.innerText = itemName;\n\n        const itemDecriptionElement = document.createElement(\"p\");\n        itemDecriptionElement.innerText = itemDecription;\n\n        div.append(itemNameElement, itemDecriptionElement);\n\n        return div;\n    };\n\n    const itemNames = [\"Angus Beef\", \"Chicken Wings\", \"Hamburger\", \"Chicken Sandwich\", \"Shoarma\", \"Broodje Frikandel\"];\n    const itemDiscriptions = [\"Premium Angus beef, expertly grilled to enhance its natural marbling, delivering exceptional tenderness and rich, full-bodied flavor.\",\n                            \"Crispy, golden chicken wings, perfectly seasoned and tossed in your choice of signature sauces for a bold and satisfying taste.\",\n                            \"A succulent grilled beef patty served in a freshly toasted bun, topped with crisp lettuce, ripe tomato, and our house-made signature sauce.\",\n                            \"Tender chicken fillet, grilled or delicately crispy, layered on a toasted bun with fresh garden toppings and a creamy house sauce.\",\n                            \"Finely sliced, aromatic spiced meat slow-roasted on a vertical rotisserie, served in warm bread with fresh vegetables and our signature garlic sauce.\",\n                            \"A classic Dutch street-food favorite: a perfectly fried frikandel sausage served in a soft roll, topped with creamy mayonnaise, curry sauce, and fresh onions.\"\n    ]\n    const itemDiv = document.createElement(\"div\");\n    itemDiv.classList.add(\"items\")\n\n    for (let i = 0; i < itemNames.length; i++) {\n        itemDiv.append(menuItem(itemNames[i], itemDiscriptions[i]))\n    }\n\n    menuDiv.append(menuHeader, itemDiv);\n    contentDiv.append(menuDiv);\n}\n\n//# sourceURL=webpack://webpack-practice/./src/menu.js?\n}");
 
 /***/ }
 
@@ -152,6 +202,9 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _st
 /******/ 		return module.exports;
 /******/ 	}
 /******/ 	
+/******/ 	// expose the modules object (__webpack_modules__)
+/******/ 	__webpack_require__.m = __webpack_modules__;
+/******/ 	
 /************************************************************************/
 /******/ 	/* webpack/runtime/compat get default export */
 /******/ 	(() => {
@@ -177,6 +230,18 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _st
 /******/ 		};
 /******/ 	})();
 /******/ 	
+/******/ 	/* webpack/runtime/global */
+/******/ 	(() => {
+/******/ 		__webpack_require__.g = (function() {
+/******/ 			if (typeof globalThis === 'object') return globalThis;
+/******/ 			try {
+/******/ 				return this || new Function('return this')();
+/******/ 			} catch (e) {
+/******/ 				if (typeof window === 'object') return window;
+/******/ 			}
+/******/ 		})();
+/******/ 	})();
+/******/ 	
 /******/ 	/* webpack/runtime/hasOwnProperty shorthand */
 /******/ 	(() => {
 /******/ 		__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop))
@@ -191,6 +256,55 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _st
 /******/ 			}
 /******/ 			Object.defineProperty(exports, '__esModule', { value: true });
 /******/ 		};
+/******/ 	})();
+/******/ 	
+/******/ 	/* webpack/runtime/publicPath */
+/******/ 	(() => {
+/******/ 		var scriptUrl;
+/******/ 		if (__webpack_require__.g.importScripts) scriptUrl = __webpack_require__.g.location + "";
+/******/ 		var document = __webpack_require__.g.document;
+/******/ 		if (!scriptUrl && document) {
+/******/ 			if (document.currentScript && document.currentScript.tagName.toUpperCase() === 'SCRIPT')
+/******/ 				scriptUrl = document.currentScript.src;
+/******/ 			if (!scriptUrl) {
+/******/ 				var scripts = document.getElementsByTagName("script");
+/******/ 				if(scripts.length) {
+/******/ 					var i = scripts.length - 1;
+/******/ 					while (i > -1 && (!scriptUrl || !/^http(s?):/.test(scriptUrl))) scriptUrl = scripts[i--].src;
+/******/ 				}
+/******/ 			}
+/******/ 		}
+/******/ 		// When supporting browsers where an automatic publicPath is not supported you must specify an output.publicPath manually via configuration
+/******/ 		// or pass an empty string ("") and set the __webpack_public_path__ variable from your code to use your own logic.
+/******/ 		if (!scriptUrl) throw new Error("Automatic publicPath is not supported in this browser");
+/******/ 		scriptUrl = scriptUrl.replace(/^blob:/, "").replace(/#.*$/, "").replace(/\?.*$/, "").replace(/\/[^\/]+$/, "/");
+/******/ 		__webpack_require__.p = scriptUrl;
+/******/ 	})();
+/******/ 	
+/******/ 	/* webpack/runtime/jsonp chunk loading */
+/******/ 	(() => {
+/******/ 		__webpack_require__.b = (typeof document !== 'undefined' && document.baseURI) || self.location.href;
+/******/ 		
+/******/ 		// object to store loaded and loading chunks
+/******/ 		// undefined = chunk not loaded, null = chunk preloaded/prefetched
+/******/ 		// [resolve, reject, Promise] = chunk loading, 0 = chunk loaded
+/******/ 		var installedChunks = {
+/******/ 			"main": 0
+/******/ 		};
+/******/ 		
+/******/ 		// no chunk on demand loading
+/******/ 		
+/******/ 		// no prefetching
+/******/ 		
+/******/ 		// no preloaded
+/******/ 		
+/******/ 		// no HMR
+/******/ 		
+/******/ 		// no HMR manifest
+/******/ 		
+/******/ 		// no on chunks loaded
+/******/ 		
+/******/ 		// no jsonp function
 /******/ 	})();
 /******/ 	
 /******/ 	/* webpack/runtime/nonce */
